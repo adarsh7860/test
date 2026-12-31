@@ -1,1 +1,0 @@
-Temporary audit fixture added through the multi-file write path.
